@@ -5,12 +5,12 @@ const path = require('path');
 
 const app = express();
 
-if (!process.env.PORT) {
-  const msg = 'Error: Please set the PORT environment variable.';
-  throw new Error(msg)
-}
+//if (!process.env.PORT) {
+//  const msg = 'Error: Please set the PORT environment variable.';
+//  throw new Error(msg)
+//}
 
-const port = process.env.PORT;
+const port = 3000; //process.env.PORT;
 
 app.get('/', (req, res) => {
   res.send('Hello World!');
